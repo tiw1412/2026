@@ -1,0 +1,61 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>цвета чекай</title>
+    <style>
+        .color{
+            width: 140px;
+            height: 140px;
+            border-width: 3px;
+            }
+        .red{
+            background-color: rgb(231, 62, 62);
+            border-color: darkred;
+        }
+        .blue{
+            background-color: rgb(107, 107, 235);
+            border-color: darkblue;
+        }
+        .green{
+            background-color: rgb(148, 248, 148);
+            border-color: darkgreen;
+        }
+        .yellow{
+            background-color: rgb(255, 255, 69);
+            border-color: darkgoldenrod;
+        }
+        .game{
+            display: grid;
+            grid-template-columns: 140px 140px;
+            gap: 15px;
+        }
+        #btn_start{
+            background-color: wheat;
+            border-color: wheat;
+            width: 400px;
+            height: 100px;
+            border-width: 5px;
+            font-weight: 800;
+            color: rgb(63, 63, 63);
+        }
+    </style>
+</head>
+<body>
+    <h1>Цвета в башке надо держать</h1>
+    <button id = 'btn_start'>Накачать гуру</button>
+
+    <div>
+        Руанда: <span id="round">0</span>
+    </div>
+
+    <div class="game">
+        <button class="color red" data-color="red"></button>
+        <button class="color blue" data-color="blue"></button>
+        <button class="color green" data-color="green"></button>
+        <button class="color yellow" data-color="yellow"></button>
+    </div>
+        <script src="script.js"></script>
+</body>
+</html>
