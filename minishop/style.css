@@ -1,0 +1,27 @@
+body{
+    background-color: black;
+    color: rgb(0, 255, 0);
+    text-align: center;
+    font-family: monospace;
+    font-size: large;
+    margin: 30px;
+}
+#products{
+    display: flex;
+    flex-wrap: wrap;
+    gap: 15px;
+    justify-content: center;
+}
+.cart{
+    padding: 15px;
+    width: 400px;
+    align-content: center;
+}
+button{
+    background-color: greenyellow;
+    border-color: green;
+    border: solid;
+    border-radius: 12px;
+    border-width: 7px;
+    height: 40px;
+}
